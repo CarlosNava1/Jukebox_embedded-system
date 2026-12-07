@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **Carlos Navarro Juan**
+- **Carlos Navarro**
 
 ## Project Description
 
